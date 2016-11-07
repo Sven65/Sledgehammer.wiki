@@ -118,14 +118,24 @@ The usage is `=>edit <event> <responseType> <value>`
 (If the event has a `❌` next to it, it's not been added yet.)
 - onJoin
   - The onJoin event is emited when a user joins the server.
+    - Emits the tag `${user}`
 - onLeave
   - The onLeave event is emited when a user leaves the server.
+     - Emits the tag `${user}`
 - onKick
   - The onKick event is emited when a user is kicked from the server by the `kick` command.
+     - Emits the tags `${kicker}`, `${kickCount}` and `${kicks}`
 - onBan
   - The onBan event is emited when a user is banned from the server by the `ban` command.
+    - Emits the tags `${banner}`, `${banCount}` and `${bans}`
 - onUnban
   - The onUnban event is emited when a user is unbanned from the server.
+- onMute
+  - The onMute event is emited when a user is muted on a server.
+     - Emits the tags `${muter}`, `${muteCount}` and `${mutes}`
+- onUnmute
+  - The onUnmute event is emited when a user is unmuted on the server.
+    - Emits the tags `${muter}`, `${muteCount}` and `${unmutes}`
 - onEmojiCreate ❌
   - The onEmojiCreate event is emited when an emoji is created on the server.
 - onEmojiDelete ❌
@@ -172,7 +182,7 @@ The message parameter can be edited using certain tags to get information about 
 ##### <a name="edit-message-tags"></a> Tags
 
 - Date tags
- ```sh
+```sh
   %%   a literal %
   %a   locale's abbreviated weekday name (e.g., Sun)
   %A   locale's full weekday name (e.g., Sunday)
@@ -187,7 +197,7 @@ The message parameter can be edited using certain tags to get information about 
   %T   time; same as %H:%M:%S
   %y   last two digits of year (00..99)
   %Y   year
- ```
+```
 
 #### <a name="message"></a> Message
 The message command is used to configure what messages should be sent.
@@ -204,7 +214,7 @@ The usage is `=>message <type> <true/false>`
 - Linkdelete
 - Blacklistdelete
 - Mute
-- Unmute ❌
+- Unmute
 - EmojiCreate ❌
 - EmojiUpdate ❌
 - EmojiDelete ❌
