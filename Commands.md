@@ -136,6 +136,17 @@ The usage is `=>edit <event> <responseType> <value>`
 - onUnmute
   - The onUnmute event is emited when a user is unmuted on the server.
     - Emits the tags `${muter}`, `${muteCount}` and `${unmutes}`
+- onLinkRemove
+  - The onLinkRemove event is emited when Sledgehammer removes a link.
+    - Tag emits
+      - `${type}`
+      - `${From}`
+      - `${FromName}`
+      - `${FromID}`
+      - `${FromDiscrim}`
+      - `${Channel}`
+      - `${ChannelName}`
+      - `${ChannelID}`
 - onEmojiCreate ❌
   - The onEmojiCreate event is emited when an emoji is created on the server.
 - onEmojiDelete ❌
