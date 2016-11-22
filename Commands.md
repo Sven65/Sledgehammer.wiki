@@ -147,12 +147,35 @@ The usage is `=>edit <event> <responseType> <value>`
       - `${Channel}`
       - `${ChannelName}`
       - `${ChannelID}`
-- onEmojiCreate ❌
+- onEmojiCreate 
   - The onEmojiCreate event is emited when an emoji is created on the server.
+    - Tag emits
+      - `${emoji}`
+      - `${emojiname}`
+      - `${emojiid}`
+      - `${emojicreated}`
+      - `${emojiurl}`
 - onEmojiDelete ❌
   - The onEmojiDelete event is emited when an emoji is deleted on the server.
+    - Tag emits
+      - `${emoji}`
+      - `${emojiname}`
+      - `${emojiid}`
+      - `${emojicreated}`
+      - `${emojiurl}`
 - onEmojiUpdate ❌
   - The onEmojiUpdate event is emited when an emoji is updated on the server.
+    - Tag emits
+      - `${oldemoji}`
+      - `${oldemojiname}`
+      - `${oldemojiid}`
+      - `${oldemojicreated}`
+      - `${oldemojiurl}`
+      - `${newemoji}`
+      - `${newemojiname}`
+      - `${newemojiid}`
+      - `${newemojicreated}`
+      - `${newemojiurl}`
 - onMemberUpdate ❌
   - The onMemberUpdate event is emited when a member of the server changes - i.e. new role, removed role, nickname.
 - onUserUpdate ❌
@@ -226,9 +249,9 @@ The usage is `=>message <type> <true/false>`
 - Blacklistdelete
 - Mute
 - Unmute
-- EmojiCreate ❌
-- EmojiUpdate ❌
-- EmojiDelete ❌
+- EmojiCreate
+- EmojiUpdate
+- EmojiDelete
 - MemberUpdate ❌
 - UserUpdate ❌
 - ServerUpdate ❌
