@@ -1,0 +1,30 @@
+# [Home](https://github.com/Sven65/Sledgehammer/wiki)
+# [ACL](https://github.com/Sven65/Sledgehammer/wiki/ACL)
+
+## Commands
+- Admin
+  - [Ban]()
+  - [Blacklist]()
+  - [Clean]()
+  - [Kick]()
+  - [Mute]()
+  - [Unban]()
+  - [Unmute]()
+  - [Reason]()
+  - [Whitelist]()
+- Config
+  - [ACL]()
+  - [Config]()
+  - [Edit]()
+  - [Linkfilter]()
+  - [Message]()
+  - [Modlog]()
+  - [Role]()
+  - [Setprefix]()
+- General
+  - [Help]()
+  - [Invite]()
+  - [Ping]()
+- Owner *pointless trying to execute these if you aren't the owner*
+  - Eval
+  - Exec
