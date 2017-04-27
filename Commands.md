@@ -205,6 +205,9 @@ The usage is `=>edit <event> <responseType> <value>`
 - Message
   - Sets the message to send when the event is emited
 
+- Embed
+  - Utilises the 'Discord RichEmbed' feature. soon™
+
 ##### <a name="edit-value"></a>Values
 
 If the response type is set to `message`, the value should be formatted as `[#channel] message`
