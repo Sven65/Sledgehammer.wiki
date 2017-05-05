@@ -4,6 +4,7 @@ ___
 - [Admin Commands](#admin)
   - [Kick](#kick)
   - [Ban](#ban)
+  - [Reason]() *WIP*
   - [Clean](#clean)
   - [Blacklist](#blacklist)
   - [Whitelist](#whitelist)
@@ -20,8 +21,8 @@ ___
   - [Message](#message)
   - [Role](#role)
 - [General Commands](#general)
-  - [Ping](#ping)
-  - [Help](#help)
+  - [Ping](#ping) *Improving*
+  - [Help](#help) *Fixed*
   - [Invite](#invite)
 
 
