@@ -2,28 +2,28 @@
 ___
 
 - [Admin Commands](#admin)
-  - [Kick](#kick)
   - [Ban](#ban)
-  - [Reason]() *WIP*
-  - [Clean](#clean)
   - [Blacklist](#blacklist)
-  - [Whitelist](#whitelist)
+  - [Clean](#clean)
+  - [Kick](#kick)
   - [Mute](#mute)
+  - [Reason](#reason) *WIP*
+  - [Whitelist](#whitelist)
 - [Config Commands](#config)
-  - [Modlog](#modlog)
-  - [Linkfilter](#linkfilter)
   - [Config](#config-command)
-  - [Setprefix](#setprefix)
   - [Edit](#edit)
     - [Events](#edit-events)
     - [Response Types](#edit-types)
     - [Values](#edit-value)
+  - [Linkfilter](#linkfilter)
   - [Message](#message)
+  - [Modlog](#modlog)
   - [Role](#role)
+  - [Setprefix](#setprefix)
 - [General Commands](#general)
-  - [Ping](#ping) *Improving*
   - [Help](#help) *Fixed*
   - [Invite](#invite)
+  - [Ping](#ping) *Improving*
 
 
 
@@ -71,6 +71,8 @@ The usage is `=>mute @user [@user] [@user]`
 
 The command also requires some configuration to be done.
 
+#### <a name="reason"></a>Reason
+**Work In Progress.**
 
 ___
 
