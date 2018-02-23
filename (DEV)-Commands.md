@@ -19,3 +19,15 @@
   - Help
   - Invite
   - Ping
+
+## Admin
+
+## Config
+
+## General
+
+### Docs
+
+### Help
+
+### Invite
